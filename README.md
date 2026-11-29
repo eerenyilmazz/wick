@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔥 Wick
+# Wick
 
 **A mobile dating app built around time-limited chat sessions.**
 
@@ -276,6 +276,10 @@ POST /internal/verify/{userId}/reject
 See [`BUGS.md`](BUGS.md) for the tracked bug list.
 
 ---
+
+## Contributing and security
+
+Contributions require the owner's written permission; see [`CONTRIBUTING.md`](CONTRIBUTING.md). Report vulnerabilities privately as described in [`SECURITY.md`](SECURITY.md); never in a public issue.
 
 ## License
 
